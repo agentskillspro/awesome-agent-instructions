@@ -7,7 +7,7 @@ Thank you for helping to improve this list. Please read these guidelines before 
 An entry must meet all of the following:
 
 1. **Open.** It is open source software under an OSI-approved licence, an open specification, an openly available dataset, or a freely readable paper or guide. Source-available projects (for example under the Elastic License or the BSL) are not listed.
-2. **Relevant.** It helps people test, evaluate, compare or red-team prompts, models, agents or LLM applications. General observability platforms are listed only when evaluation is a main feature.
+2. **Relevant.** It is a format, official documentation page, tool, collection or paper about the repository instruction files that coding agents read (AGENTS.md, CLAUDE.md, GEMINI.md, Cursor rules, Copilot instructions and similar). Collections of individual rule files are listed only when they are notable reference collections.
 3. **Active or historically important.** It has been updated in roughly the last two years, or it is a reference work or project that others build on. Archived repositories are not listed unless they are historically important, and then the entry says they are archived.
 4. **Substantive.** It is not a marketing page, product landing page or marketplace listing. Commercial projects are welcome when the linked page is open source code or an open specification.
 
