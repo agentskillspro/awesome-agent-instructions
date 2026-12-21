@@ -24,6 +24,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Gemini CLI context files (GEMINI.md)](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/gemini-md.md) - Gemini CLI documentation for GEMINI.md context files and how they are loaded hierarchically.
 - [GitHub Copilot repository instructions](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions) - GitHub documentation for `.github/copilot-instructions.md`, path-specific instruction files and AGENTS.md support in Copilot.
 - [Kiro steering](https://kiro.dev/docs/steering/) - Kiro documentation for steering files that give the agent persistent project knowledge.
+- [Windsurf memories and rules](https://docs.windsurf.com/windsurf/cascade/memories) - Windsurf documentation for Rules in `.windsurf/rules/` and the `.windsurfrules` file, and Memories that Cascade saves from conversations.
 
 ## Generators and sync tools
 
