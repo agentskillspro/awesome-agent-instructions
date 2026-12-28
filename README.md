@@ -21,6 +21,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Claude Code memory (CLAUDE.md)](https://code.claude.com/docs/en/memory) - Anthropic documentation for CLAUDE.md files, how Claude Code loads them from the user, project and subdirectory levels, and imports.
 - [Codex and AGENTS.md](https://developers.openai.com/codex/guides/agents-md) - OpenAI documentation for how Codex discovers and merges AGENTS.md files.
 - [Cursor rules](https://cursor.com/docs/context/rules) - Cursor documentation for project rules in `.cursor/rules`, user rules and AGENTS.md support.
+- [Devin Local Customizations](https://docs.devin.ai/desktop/devin-local/customizations) - Documents how Devin Local loads `.devin/rules/` files and imports legacy `.windsurf/rules/` and `.windsurfrules` files by default.
 - [Gemini CLI context files (GEMINI.md)](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/gemini-md.md) - Gemini CLI documentation for GEMINI.md context files and how they are loaded hierarchically.
 - [GitHub Copilot repository instructions](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions) - GitHub documentation for `.github/copilot-instructions.md`, path-specific instruction files and AGENTS.md support in Copilot.
 - [Kiro steering](https://kiro.dev/docs/steering/) - Kiro documentation for steering files that give the agent persistent project knowledge.
